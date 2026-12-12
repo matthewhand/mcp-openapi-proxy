@@ -37,6 +37,8 @@ dev = [
 ]
 
 [tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-m 'not integration'"
 markers = [
     "integration: mark a test as an integration test"
 ]
